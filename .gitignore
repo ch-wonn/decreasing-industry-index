@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Data files are intentionally excluded
+data/external/*
+data/interim/*
+data/processed/*
+
+# Local model and experiment artifacts
+*.pkl
+*.joblib
+wandb/
+
